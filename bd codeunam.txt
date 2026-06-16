@@ -1,0 +1,26 @@
+CREATE DATABASE codeunam;  /*  Creando la base de datos */
+
+/*  Creando la tabla */
+ CREATE TABLE persona (
+  id INT(10) NOT NULL,
+  nombre VARCHAR(30) DEFAULT NULL,
+  edad INT(3) DEFAULT NULL,
+  profesion VARCHAR(30) DEFAULT NULL,
+  telefono DECIMAL(10,0) DEFAULT NULL,
+  PRIMARY KEY (id)
+) ENGINE=INNODB DEFAULT CHARSET=latin1;
+
+/*  Insertando datos a la tabla */
+INSERT  INTO persona(id, nombre, edad, profesion, telefono) 
+VALUES 
+(111,'admin',25,'Ingeniero','5555'),
+(123,'Cristian David Henao',28,'Instructor','34566'),
+(258,'Carlos Andrés Henao',25,'Ingeniero','4567');
+
+/*  Mostrando la tabla */
+SELECT * FROM persona;
+
+
+/* para eliminar registro de la tabla */
+DELETE FROM persona
+WHERE id = 558;
