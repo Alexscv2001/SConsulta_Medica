@@ -1,5 +1,56 @@
-﻿bin/
+﻿# Build output
+/bin/
+**/bin/
+/out/
+**/out/
+/target/
+
+# Java compiled class files
 *.class
+
+# Packages
 *.jar
+*.war
+*.ear
+
+# Eclipse metadata
+.classpath
+.project
 .settings/
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime files
+*.log
+*.tmp
+*.temp
+*.swp
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependency jars
 mysql-connector-java-8.0.25.jar
+
+# Other common ignores
+*.class.jar
+*~
+
+# Ignore generated files and archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
